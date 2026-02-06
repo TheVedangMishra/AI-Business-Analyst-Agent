@@ -1,0 +1,14 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+outputs/
+*.log
+.env.*
+*.sqlite3
+.venv/
+.idea/
